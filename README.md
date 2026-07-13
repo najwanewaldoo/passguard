@@ -21,7 +21,7 @@ A lightweight Node.js CLI tool that analyzes password strength using entropy cal
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/passguard.git
+git clone https://github.com/najwanewaldoo/passguard.git
 ```
 
 Move into the project directory:
